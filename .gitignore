@@ -1,0 +1,14 @@
+.venv/
+venv/
+mediapipe_env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+.env
+.env.*
+
+.vscode/
+.idea/
+
+*.log
